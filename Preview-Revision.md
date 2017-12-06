@@ -8,7 +8,7 @@
 there are only a couple of extra steps that needs to be made to get this to work.
 
 - add a new `template` param to the `include` declaration.
-  * the template path is relative to `views`, for example `view/posts/preview`
+  * the template path is relative to `views`, for example `views/posts/preview`.
   * the template name could be anything you want, this is just a place to send the revision data to.
 
     ```blade
