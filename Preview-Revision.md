@@ -1,4 +1,4 @@
-## Starting of v1.2.0, you will be able to preview the revision on the fly.
+## Starting of v1.2.0, we will be able to preview the revision on the fly.
 
 > note that if you don't need this feature, no changes is required, just follow the default [usage](https://github.com/ctf0/Odin#usage) steps and you are done.
 
