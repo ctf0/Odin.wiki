@@ -13,7 +13,10 @@ there are only a couple of extra steps that needs to be made to get this to work
 
     ```blade
     @if (count($post->revisions))
-        @include('Odin::list', ['revisions' => $post->revisions, 'template' => 'posts.preview'])
+        @include('Odin::list', [
+          'revisions' => $post->revisions, 
+          'template' => 'posts.preview'
+        ])
     @endif
     ```
 
